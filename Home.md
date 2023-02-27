@@ -1,5 +1,3 @@
-This is a documentation repo as a quick look up for adding additional users to a Linux VM in AWS EC2.
-
 Usually the AWS EC2 will have or require a key pair generated at the time of launch in the VM instance.
 
 User of the VM would be defaulted to either ec2user case if the AMI is Amazon Linux Image V2 , ubuntu incase of the AMI is Ubuntu variant and so on. 
